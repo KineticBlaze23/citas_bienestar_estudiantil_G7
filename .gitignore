@@ -1,0 +1,19 @@
+# Dependencias y entornos virtuales
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.pyc
+vendor/
+target/
+
+# Variables de entorno reales
+.env
+.env.local
+
+# Archivos de sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
